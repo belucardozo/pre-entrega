@@ -1,17 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi sitio web</title>
-    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet"> -->
+    <meta name="description" content="Tienda online de discos de vinilo y ediciones especiales. Explorá nuestro catálogo musical y armá tu colección.">
+    <title>Daydream vinyl: Tienda de vinilos</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Quintessential&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> 
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> 
 </head>
 
 <body>
@@ -30,9 +28,10 @@
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
-        <a href="#" class="icono-carrito">
-            <i class="fa-solid fa-cart-shopping"></i>
-        </a>
+        <button class="icono-carrito" aria-label="Ver carrito">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            <span id="contador-carrito">0</span>
+        </button>
     </header>
 
     <main>
@@ -45,110 +44,28 @@
         <section id="productos" class="productos">
             <h2>Productos</h2>
             <p class="texto-banner">Explorá nuestra colección de vinilos y encontrá la banda sonora perfecta para cada momento.</p>
-            <div class="contenedor-productos">
-                <!-- TARJETA 1 -->
-                <article class="tarjeta-producto">
-                    <div class="contenedor-imagen">
-                        <img src="./img/portada-lana.jpg" 
-                        alt="Portada del vinilo" 
-                        class="portada-producto"
-                        loading="lazy">
-                        <img src="./img/vinilo-lana.jpg"
-                        alt="vinilo"
-                        class="vinilo-producto"
-                        loading="lazy">
-                    </div>
-                    <div class="contenido-producto">
-                        <h3 class="titulo-producto">Blue Banisters</h3>
-                        <p class="artista-producto">Lana del Rey</p>
-                        <p class="descripcion-producto">Un viaje íntimo y melancólico a través del piano, la poesía y la voz inconfundible de Lana Del Rey en una edición en vinilo de alta fidelidad.</p>
-                        <div class="footer-producto">
-                            <span class="precio-producto">Precio: $45.000</span>
-                            <button class="boton-carrito">Agregar al Carrito</button>
-                        </div>   
-                    </div>                    
-                </article>
-                <!-- TARJETA 2 -->
-                <article class="tarjeta-producto">
-                    <div class="contenedor-imagen">
-                        <img src="./img/portada-breach.jpg" 
-                        alt="Portada del vinilo" 
-                        class="portada-producto"
-                        loading="lazy">
-                        <img src="./img/vinilo-breach.jpg"
-                        alt="vinilo"
-                        class="vinilo-producto"
-                        loading="lazy">
-                    </div>
-                    <div class="contenido-producto">
-                        <h3 class="titulo-producto">Breach</h3>
-                        <p class="artista-producto">Twenty One Pilots</p>
-                        <p class="descripcion-producto">Un álbum conceptual cargado de energía, ritmos dinámicos y sintetizadores potentes que marcan una nueva era en el universo de la banda.</p>
-                        <div class="footer-producto">
-                            <span class="precio-producto">Precio: $60.000</span>
-                            <button class="boton-carrito">Agregar al Carrito</button>
-                        </div>   
-                    </div>                    
-                </article>
-                <!-- TARJETA 3 -->
-                <article class="tarjeta-producto">
-                    <div class="contenedor-imagen">
-                        <img src="./img/portada-mac.jpg" 
-                        alt="Portada del vinilo" 
-                        class="portada-producto"
-                        loading="lazy">
-                        <img src="./img/vinilo-mac.jpg"
-                        alt="vinilo"
-                        class="vinilo-producto"
-                        loading="lazy">
-                    </div>
-                    <div class="contenido-producto">
-                        <h3 class="titulo-producto">The Divine Femenine</h3>
-                        <p class="artista-producto">Mac Miller</p>
-                        <p class="descripcion-producto">Una celebración del amor, la vulnerabilidad y el jazz-rap. Incluye 'Dang!' y un sonido analógico que resalta la calidez de su producción.</p>
-                        <div class="footer-producto">
-                            <span class="precio-producto">Precio: $30.000</span>
-                            <button class="boton-carrito">Agregar al Carrito</button>
-                        </div>   
-                    </div>                    
-                </article>
-                <!-- TARJETA 4 -->
-                <article class="tarjeta-producto">
-                    <div class="contenedor-imagen">
-                        <img src="./img/portada-submarine.jpg" 
-                        alt="Portada del vinilo" 
-                        class="portada-producto"
-                        loading="lazy">
-                        <img src="./img/vinilo-submarine.jpg"
-                        alt="vinilo"
-                        class="vinilo-producto"
-                        loading="lazy">
-                    </div>
-                    <div class="contenido-producto">
-                        <h3 class="titulo-producto">Submarine</h3>
-                        <p class="artista-producto">The Marias</p>
-                        <p class="descripcion-producto">Un paisaje sonoro hipnótico, azul y lleno de dream pop y R&B. La voz suave de María Zardoya se siente increíble en formato vinilo.</p>
-                        <div class="footer-producto">
-                            <span class="precio-producto">Precio: $50.000</span>
-                            <button class="boton-carrito">Agregar al Carrito</button>
-                        </div>                        
-                    </div>                    
-                </article>
-            </div>
+            <div class="contenedor-productos"></div>
         </section>
+        <!-- SECCION carrito -->
+        <section id="carrito">
+            <button type="button" id="cerrar-carrito" aria-label="Cerrar carrito">✕</button>
+            <h2>Carrito de compras</h2>
+            <p id="mensaje-compra" aria-live="polite"></p>
+            <ul id="lista-carrito"></ul>
+            <p>
+                TOTAL: $<span id="total-carrito">0</span>
+            </p>
+            <button type="button" class="vaciar-carrito">Vaciar carrito</button>
+            <button type="button" class="finalizar-compra">Finalizar compra</button>
+        </section>
+
         <!-- PLAYLIST -->
         <section id="playlist" class="playlist">
             <h2>Playlist Recomendada</h2>
             <p>Inspirada en nuestra coleccion de vinilos</p>
             <div class="contenedor-multimedia">
-                <!-- <iframe  
-                style="border-radius:12px" 
-                src="https://open.spotify.com/embed/playlist/18onrOpC5Fo7SXRy1C3R7S?si=WRDtdM84RIyioQZ6yywkFA" 
-                width="100%" height="352" frameBorder="0" allowfullscreen="" 
-                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
-                loading="lazy">
-                </iframe> -->
-                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/18onrOpC5Fo7SXRy1C3R7S?utm_source=generator&si=173a3f19f5494e79" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>            </div>
+                <iframe data-testid="embed-iframe" style="border-radius:12px" title="Playlist recomendada de Daydream Vinyl" src="https://open.spotify.com/embed/playlist/18onrOpC5Fo7SXRy1C3R7S?utm_source=generator&si=173a3f19f5494e79" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
         </section>
         <!-- RESEÑAS -->
         <section id="reseñas" class="reseñas">
@@ -174,21 +91,21 @@
         <!-- CONTACTO -->
         <section id="contacto" class="contacto">
             <h2>Contactanos</h2>
-            <form action="https://formspree.io/f/xeaerpkn" method="POST" class="formulario-contacto">
+            <form action="https://formspree.io/f/xeaerpkn" method="POST" class="formulario-contacto" novalidate>
                 <div class="campo">
                     <label for="nombre">Nombre:</label>
-                    <input type="text" name="nombre" id="nombre" placeholder="ingrese su nombre" minlength="3" maxlength="60" required>                    
+                    <input type="text" name="nombre" id="nombre" placeholder="ingresá tu nombre" minlength="3" maxlength="60" required>                    
                 </div>
                 <div class="campo">
                     <label for="email">Email:</label>
-                    <input type="email" name="email" id="email" placeholder="ingrese su email" required>                    
+                    <input type="email" name="email" id="email" placeholder="ingresá tu email" required>                    
                 </div>
                 <div class="campo">
                     <label for="mensaje">Mensaje:</label>
-                    <textarea name="mensaje" id="mensaje" placeholder="Escribi tu mensaje">
-                    </textarea>                    
+                    <textarea name="mensaje" id="mensaje" placeholder="Escribí tu mensaje"></textarea>                    
                 </div>
                 <button type="submit" class="boton-enviar">Enviar</button>
+                <p id="mensaje-formulario" aria-live="polite"></p>
             </form>
         </section>
     </main>
@@ -197,5 +114,6 @@
         <br>
         <p>Belen Cardozo - Talento Tech</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
